@@ -31,7 +31,11 @@
 
 ## ☀️ About Me
 
-Senior Software Engineer with **10+ years** building scalable backend systems and cloud-native platforms on **AWS**. I design enterprise microservices, Kubernetes (EKS) infrastructure, and CI/CD automation for large-scale production systems, and I enjoy removing manual work through automation.
+Senior Software Engineer with 10+ years building scalable backend systems and cloud-native platforms on AWS. Extensive experience delivering enterprise-grade microservices, Kubernetes (EKS) infrastructure, and CI/CD automation for Apple production systems.
+
+Proven track record of engineering end-to-end deployment platforms, including one-click Kubernetes provisioning, improving deployment efficiency, reliability, and system scalability. Strong expertise in App Development, platform engineering, DevOps practices, observability, and distributed system design.
+
+Hands-on experience with Generative AI integrations, Spring AI, and RAG-based architectures, combined with deep knowledge of the full software development lifecycle. Recognized for driving automation, reducing operational overhead, and improving developer productivity in high-scale environments.
 
 I also build with **Generative AI**: Spring AI, RAG architectures, MCP servers, and agentic workflows.
 
