@@ -37,7 +37,6 @@ Proven track record of engineering end-to-end deployment platforms, including on
 
 Hands-on experience with Generative AI integrations, Spring AI, and RAG-based architectures, combined with deep knowledge of the full software development lifecycle. Recognized for driving automation, reducing operational overhead, and improving developer productivity in high-scale environments.
 
-I also build with **Generative AI**: Spring AI, RAG architectures, MCP servers, and agentic workflows.
 
 | | |
 |---|---|
